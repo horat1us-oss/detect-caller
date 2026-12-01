@@ -3,7 +3,8 @@
 [![Latest Stable Version](https://poser.pugx.org/horat1us/detect-caller/version)](https://packagist.org/packages/horat1us/detect-caller)
 [![Total Downloads](https://poser.pugx.org/horat1us/detect-caller/downloads)](https://packagist.org/packages/horat1us/detect-caller)
 [![Test & Lint](https://github.com/horat1us-oss/detect-caller/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/detect-caller/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/horat1us/detect-caller/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/detect-caller)
+[![codecov](https://codecov.io/gh/horat1us-oss/detect-caller/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/detect-caller)
+[![License](https://poser.pugx.org/horat1us/detect-caller/license)](https://packagist.org/packages/horat1us/detect-caller)
 
 Util to detect caller of current method/function.
 
