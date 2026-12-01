@@ -2,3 +2,6 @@
 /.idea/
 .php-cs-fixer.cache
 coverage.xml
+/composer.lock
+.phpunit.result.cache
+.phpunit.cache/
