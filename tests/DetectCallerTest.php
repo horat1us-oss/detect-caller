@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Tests;
 
@@ -30,7 +32,7 @@ class DetectCallerTest extends TestCase
             [__FUNCTION__, DetectCaller::function(),],
             [__CLASS__, DetectCaller::class(),],
             [DetectCaller::class(), (fn() => DetectCaller::class(1))(),],
-            [(string)__LINE__, (fn() => DetectCaller::line())(),],
+            [(string) __LINE__, (fn() => DetectCaller::line())(),],
             ['::', DetectCaller::type(),],
         ];
     }
